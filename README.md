@@ -4,12 +4,9 @@
 Touch the light to read the message, reply, or open the app. Coucou also adds invisible shortcut
 zones along the edge of the screen.
 
-Coucou is the new name of Edgewise, with a new look. It is a separate app: see
-[Coming from Edgewise](#coming-from-edgewise).
-
 **[⬇ Download the latest version](https://github.com/hamouzIIpseity/coucou/releases/latest)** · Android 8.0 or newer · free · *[Version française plus bas](#coucou-en-français)*
 
-![Four Coucou screens: welcome, a glow on the phone, the message styles and the shortcut zones](images/screens.png)
+![Five Coucou screens: home, a glow on the phone, the Sakura bubble, the Ink shade and the shortcut zones](images/screens.png)
 
 ## What it does
 
@@ -32,15 +29,6 @@ Coucou is the new name of Edgewise, with a new look. It is a separate app: see
   can give a contact or a keyword its own colour.
 
 ![The 18 looks, each as the bubble and as the panel](images/looks.png)
-
-## Coming from Edgewise
-
-Coucou installs beside Edgewise; it does not replace it. To move over with your settings:
-
-1. In Edgewise, Home › ⋮ › **Export settings**.
-2. Install Coucou, then Home › ⋮ › **Import settings** and pick that file.
-3. Uninstall Edgewise, or both apps light the edge for every message. If Edgewise hid banners with your
-   Wi‑Fi, tap **Unpair the device** in Edgewise first (see [Uninstall](#uninstall)).
 
 ## Privacy
 
@@ -183,9 +171,6 @@ versions and the app's log. It never contains your notifications.
 Touchez la lueur pour lire le message, y répondre ou ouvrir l'app. Coucou ajoute aussi des zones
 de raccourcis invisibles sur le bord de l'écran.
 
-Coucou est le nouveau nom de Coucou, avec un nouveau look. C'est une appli à part : voir
-[Vous aviez Edgewise](#vous-aviez-edgewise).
-
 **[⬇ Télécharger la dernière version](https://github.com/hamouzIIpseity/coucou/releases/latest)** · Android 8.0 ou plus récent · gratuit
 
 ## Ce que fait Coucou
@@ -208,16 +193,6 @@ Coucou est le nouveau nom de Coucou, avec un nouveau look. C'est une appli à pa
   petite lueur avec un bouton pour raccrocher. Le lecteur de musique a sa propre carte.
 - **Au calme quand vous voulez.** Heures calmes, Ne pas déranger, pause pendant les jeux. Des règles
   donnent sa couleur à un contact ou à un mot-clé.
-
-## Vous aviez Edgewise
-
-Coucou s'installe à côté de Coucou, sans le remplacer. Pour passer à Coucou avec vos réglages :
-
-1. Dans Edgewise, Accueil › ⋮ › **Exporter les réglages**.
-2. Installez Coucou, puis Accueil › ⋮ › **Importer des réglages** et choisissez ce fichier.
-3. Désinstallez Edgewise, sinon les deux applis allument le bord à chaque message. Si Edgewise
-   cachait les bannières avec votre Wi‑Fi, touchez d'abord **Délier l'appareil** dans Edgewise (voir
-   [Désinstaller](#désinstaller)).
 
 ## Vie privée
 

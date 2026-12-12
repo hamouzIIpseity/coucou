@@ -14,7 +14,7 @@ labels: question
 **What were you doing? / Que faisiez-vous ?**
 
 
-**Phone model, Android version and app (Coucou or Edgewise) / Modèle du téléphone, version d'Android et appli (Coucou ou Edgewise)**
+**Phone model and Android version / Modèle du téléphone et version d'Android**
 
 
 **Diagnostic** (Coucou › Home › ⋮ › Copy the diagnostic / Accueil › ⋮ › Copier le diagnostic).
