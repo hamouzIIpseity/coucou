@@ -87,7 +87,7 @@ If Android says the app was not installed, even after **Install anyway**:
   APK from the Files app rather than from a chat app.
 - **The file came through a chat app** (WhatsApp, Messenger…). These apps sometimes rename or damage APK files.
   Download it from [the releases page](https://github.com/hamouzIIpseity/coucou/releases/latest)
-  instead, opened in Chrome. The file is about 3.5 MB; a much smaller one is broken.
+  instead, opened in Chrome. The file is about 4 MB; a much smaller one is broken.
 - **A copy hides in another profile** (Secure Folder, Second Space, a work profile). Uninstall it there too.
 - If the install is still refused with Play Protect scanning turned off (see above), Coucou cannot be
   installed on that phone.
@@ -96,7 +96,9 @@ Still stuck? [Open an issue](https://github.com/hamouzIIpseity/coucou/issues/new
 
 ## Set up
 
-Open Coucou. A few short pages show what it does and let you pick a style for the message bubble.
+Open Coucou. A few short pages show what it does, let you pick a style for the message bubble, then
+offer the **starter profile** (a glow for WhatsApp, Messages, Snapchat and mail if you have them, and
+two shortcut zones on the status bar) or a blank start.
 Then **Getting started** walks you through each step, one screen at a time. Each button opens the
 right Android page.
 
@@ -266,7 +268,7 @@ Si Android dit que l'application n'a pas été installée, même après **Instal
 - **Le fichier est passé par une messagerie** (WhatsApp, Messenger…). Ces applis renomment ou abîment parfois
   les APK. Téléchargez-le plutôt depuis
   [la page des versions](https://github.com/hamouzIIpseity/coucou/releases/latest), ouverte
-  dans Chrome. Le fichier fait environ 3,5 Mo ; s'il est beaucoup plus petit, il est abîmé.
+  dans Chrome. Le fichier fait environ 4 Mo ; s'il est beaucoup plus petit, il est abîmé.
 - **Une copie se cache dans un autre profil** (Dossier sécurisé, Second espace, profil pro). Désinstallez-la
   là aussi.
 - Si l'installation est encore refusée avec l'analyse Play Protect coupée (voir plus haut), Coucou ne
@@ -276,8 +278,10 @@ Toujours bloqué ? [Ouvrez un ticket](https://github.com/hamouzIIpseity/coucou/i
 
 ## Mise en route
 
-Ouvrez Coucou. Quelques pages courtes montrent ce qu'il fait et vous laissent choisir un style pour
-la bulle de message. Ensuite, la **Mise en route** vous guide étape par étape, un écran à la fois.
+Ouvrez Coucou. Quelques pages courtes montrent ce qu'il fait, vous laissent choisir un style pour
+la bulle de message, puis proposent le **profil de départ** (une lueur pour WhatsApp, Messages,
+Snapchat et les mails si vous les avez, et deux zones de raccourcis sur la barre d'état) ou un départ
+de zéro. Ensuite, la **Mise en route** vous guide étape par étape, un écran à la fois.
 Chaque bouton ouvre la bonne page d'Android.
 
 1. **Activez l'accessibilité**, puis **autorisez les notifications**. Coucou en a besoin pour

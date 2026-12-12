@@ -14,10 +14,10 @@ labels: question
 **What were you doing? / Que faisiez-vous ?**
 
 
-**Phone model and Android version / Modèle du téléphone et version d'Android**
+**Phone model, Android version and app (Coucou or Edgewise) / Modèle du téléphone, version d'Android et appli (Coucou ou Edgewise)**
 
 
-**Diagnostic** (Edgewise › Home › ⋮ › Copy the diagnostic / Accueil › ⋮ › Copier le diagnostic).
+**Diagnostic** (Coucou › Home › ⋮ › Copy the diagnostic / Accueil › ⋮ › Copier le diagnostic).
 It holds the phone model, versions and the app's log, never your notifications.
 Il contient le modèle, les versions et le journal de l'app, jamais vos notifications.
 If the app won't install, write the exact message instead. / Si l'appli ne s'installe pas, écrivez plutôt le message exact.
